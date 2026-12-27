@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/emmanuel-still.svg">
-    <img src="docs/media/emmanuel.svg" width="100%" alt="Emmanuel, written in pixel dots that rearrange into code brackets, a guitar, a tank and a football.">
-  </picture>
+  <img src="docs/media/emmanuel.svg" width="100%" alt="Emmanuel, written in pixel dots that rearrange into code brackets, a guitar, a tank and a football.">
 </p>
 
 <h2 align="center">I keep the decisions.<br>The agents get the typing.</h2>
